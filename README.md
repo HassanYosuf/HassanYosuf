@@ -1,30 +1,156 @@
-# 💫 About Me:
-💼 Backend Developer & Data Engineer at Quantiphi Analytics, building scalable distributed systems with Java (Spring Boot) and Python/Snowflake pipelines.<br>
-🌱 Exploring AI Agents, RAG Workflows, and deepening expertise in system design and cloud-native architectures.<br>
-👯 Open to collaborating on backend systems, data engineering, and AI-integrated projects.<br>
-🏆 Triple certified — AWS Cloud Practitioner | GCP Associate Cloud Engineer | Snowflake SnowPro Core.<br>
-🌐 Portfolio: [hassanyosuf.netlify.app](https://hassanyosuf.netlify.app/)<br>
-📫 Reach me via [LinkedIn](https://linkedin.com/in/hassanyosuf) or hassanyosuf14@gmail.com<br>
-⚡ Fun fact: I love coding, gaming, and music! 🎮🎶
- 
-## 🌐 Socials:
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=firefox&logoColor=white)](https://hassanyosuf.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hassanyosuf) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hassanyosuf14@gmail.com)
- 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
- 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=HassanYosuf&theme=city_lights&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=HassanYosuf&theme=city_lights&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HassanYosuf&theme=city_lights&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
- 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=HassanYosuf&theme=transparent&no-frame=true&no-bg=false&margin-w=4)
- 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=HassanYosuf&limit=5&theme=dark&combine_all_yearly_contributions=true)
- 
----
-[![](https://visitcount.itsvg.in/api?id=HassanYosuf&icon=10&color=0)](https://visitcount.itsvg.in)
- 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hassan%20Yosuf&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Sr.%20Software%20Engineer%20I%20%40%20UsefulBI%20Corporation&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Hassan Yosuf"/>
+</p>
+
+<p align="center">
+  <a href="https://hassanyosuf.netlify.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=29B5E8&center=true&vCenter=true&width=640&lines=Backend+%26+Data+Engineer+%E2%80%A2+4%2B+years;Microservices+%E2%80%A2+Kafka+%E2%80%A2+Spring+Boot;Spark+%E2%80%A2+Snowflake+%E2%80%A2+Cloud-native+pipelines;Building+with+AI+Agents+%26+RAG" alt="Typing intro"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://hassanyosuf.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=firefox&logoColor=29B5E8" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/hassanyosuf"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:hassanyosuf14@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://x.com/HassanYosuf2"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+</p>
+
+<p align="center">
+  📍 Bengaluru, India &nbsp;&nbsp;·&nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=HassanYosuf&label=views&color=29B5E8&style=flat" alt="Profile views" align="center"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:29B5E8,100:0d1117&height=2" width="100%" alt=""/>
+
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## 👨‍💻 About Me
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+I'm a **Backend & Data Engineer** with **4+ years** of building scalable microservices, REST APIs and cloud-native data systems.
+
+- 🏢 Currently **Sr. Software Engineer I** at **UsefulBI Corporation**
+- 🚀 Previously **Senior Data Engineer** at **Quantiphi Analytics**
+- 🧠 Exploring **AI Agents**, **RAG workflows**, **system design** and **cloud-native architecture**
+- 🤝 Open to collaborating on **backend**, **data engineering** and **AI-integrated** projects
+- ⚡ Off the keyboard: gaming 🎮 and music 🎶
+
+</td>
+<td width="42%" valign="top">
+
+<h4 align="center">🏆 Certifications</h4>
+
+<table>
+<tr><td align="center" width="56"><img src="https://skillicons.dev/icons?i=aws" width="36"/></td><td><b>AWS</b><br/><sub>Cloud Practitioner</sub></td></tr>
+<tr><td align="center"><img src="https://skillicons.dev/icons?i=gcp" width="36"/></td><td><b>Google Cloud</b><br/><sub>Associate Cloud Engineer</sub></td></tr>
+<tr><td align="center"><img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="32"/></td><td><b>Snowflake</b><br/><sub>SnowPro Core</sub></td></tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
+## 💼 Experience
+
+<table>
+<tr>
+<td width="8%" align="center">🟢</td>
+<td width="62%"><b>Sr. Software Engineer I</b><br/><sub>UsefulBI Corporation</sub></td>
+<td width="30%" align="right"><sub>2026 — Present</sub></td>
+</tr>
+<tr>
+<td align="center">⚪</td>
+<td><b>Senior Data Engineer</b> <sub>(prev. Framework Engineer)</sub><br/><sub>Quantiphi Analytics</sub></td>
+<td align="right"><sub>Before 2026</sub></td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
+## 🛠️ Tech Stack
+
+<table>
+<tr>
+<td align="right" width="24%"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=java,py,html&perline=10" height="44"/></td>
+</tr>
+<tr>
+<td align="right"><b>Backend & Messaging</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=spring,kafka,redis&perline=10" height="44"/>
+&nbsp;<img src="https://cdn.simpleicons.org/hibernate/BCAE79" height="38" title="Hibernate"/>
+</td>
+</tr>
+<tr>
+<td align="right"><b>Data Engineering</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/snowflake/29B5E8" height="38" title="Snowflake"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="38" title="Apache Spark"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="38" title="Airflow"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/dbt/FF694B" height="38" title="dbt"/>
+</td>
+</tr>
+<tr>
+<td align="right"><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&perline=10" height="44"/></td>
+</tr>
+<tr>
+<td align="right"><b>Cloud & DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions&perline=10" height="44"/></td>
+</tr>
+<tr>
+<td align="right"><b>Tools</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,gitlab&perline=10" height="44"/>
+&nbsp;<img src="https://cdn.simpleicons.org/confluence/1868DB" height="38" title="Confluence"/>
+</td>
+</tr>
+<tr>
+<td align="right"><b>BI & Analytics</b></td>
+<td>Power BI &nbsp;·&nbsp; Tableau</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:29B5E8,100:0d1117&height=2" width="100%" alt=""/>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="./metrics.stats.svg" alt="GitHub stats"/>
+</p>
+
+<p align="center">
+  <img src="./metrics.languages.svg" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=HassanYosuf&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HassanYosuf/HassanYosuf/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/HassanYosuf/HassanYosuf/output/github-snake.svg" width="100%" alt="Contribution snake"/>
+  </picture>
+</p>
+
+<br/>
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="./metrics.achievements.svg" alt="GitHub achievements"/>
+</p>
+
+## 🔝 Top Contributed Repos
+
+<p align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=HassanYosuf&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" alt="Top contributed repos"/>
+</p>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt=""/>
+</p>
