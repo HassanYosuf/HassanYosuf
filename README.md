@@ -25,10 +25,6 @@
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 ## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
-
 I'm a **Backend & Data Engineer** with **4+ years** of building scalable microservices, REST APIs and cloud-native data systems.
 
 - 🏢 Currently **Sr. Software Engineer I** at **UsefulBI Corporation**
@@ -37,81 +33,53 @@ I'm a **Backend & Data Engineer** with **4+ years** of building scalable microse
 - 🤝 Open to collaborating on **backend**, **data engineering** and **AI-integrated** projects
 - ⚡ Off the keyboard: gaming 🎮 and music 🎶
 
-</td>
-<td width="42%" valign="top">
-
-<h4 align="center">🏆 Certifications</h4>
-
-<table>
-<tr><td align="center" width="56"><img src="https://skillicons.dev/icons?i=aws" width="36"/></td><td><b>AWS</b><br/><sub>Cloud Practitioner</sub></td></tr>
-<tr><td align="center"><img src="https://skillicons.dev/icons?i=gcp" width="36"/></td><td><b>Google Cloud</b><br/><sub>Associate Cloud Engineer</sub></td></tr>
-<tr><td align="center"><img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="32"/></td><td><b>Snowflake</b><br/><sub>SnowPro Core</sub></td></tr>
-</table>
-
-</td>
-</tr>
-</table>
-
 <!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
 ## 💼 Experience
 
-<table>
+**🟢 Sr. Software Engineer I** · UsefulBI Corporation<br/>
+<sub>2026 — Present · Bengaluru</sub>
+
+**⚪ Senior Data Engineer** · Quantiphi Analytics<br/>
+<sub>Before 2026 · promoted from Framework Engineer</sub>
+
+<!-- ═══════════════════════════ CERTIFICATIONS ═══════════════════════════ -->
+## 🏆 Certifications
+
+<table align="center">
 <tr>
-<td width="8%" align="center">🟢</td>
-<td width="62%"><b>Sr. Software Engineer I</b><br/><sub>UsefulBI Corporation</sub></td>
-<td width="30%" align="right"><sub>2026 — Present</sub></td>
-</tr>
-<tr>
-<td align="center">⚪</td>
-<td><b>Senior Data Engineer</b> <sub>(prev. Framework Engineer)</sub><br/><sub>Quantiphi Analytics</sub></td>
-<td align="right"><sub>Before 2026</sub></td>
+<td align="center" width="240">
+<img src="https://skillicons.dev/icons?i=aws" width="48" alt="AWS"/><br/><br/>
+<b>AWS</b><br/><sub>Cloud Practitioner</sub>
+</td>
+<td align="center" width="240">
+<img src="https://skillicons.dev/icons?i=gcp" width="48" alt="Google Cloud"/><br/><br/>
+<b>Google Cloud</b><br/><sub>Associate Cloud Engineer</sub>
+</td>
+<td align="center" width="240">
+<img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="48" alt="Snowflake"/><br/><br/>
+<b>Snowflake</b><br/><sub>SnowPro Core</sub>
+</td>
 </tr>
 </table>
 
 <!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
 ## 🛠️ Tech Stack
 
-<table>
-<tr>
-<td align="right" width="24%"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=java,py,html&perline=10" height="44"/></td>
-</tr>
-<tr>
-<td align="right"><b>Backend & Messaging</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=spring,kafka,redis&perline=10" height="44"/>
-&nbsp;<img src="https://cdn.simpleicons.org/hibernate/BCAE79" height="38" title="Hibernate"/>
-</td>
-</tr>
-<tr>
-<td align="right"><b>Data Engineering</b></td>
-<td>
-<img src="https://cdn.simpleicons.org/snowflake/29B5E8" height="38" title="Snowflake"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="38" title="Apache Spark"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="38" title="Airflow"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/dbt/FF694B" height="38" title="dbt"/>
-</td>
-</tr>
-<tr>
-<td align="right"><b>Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&perline=10" height="44"/></td>
-</tr>
-<tr>
-<td align="right"><b>Cloud & DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions&perline=10" height="44"/></td>
-</tr>
-<tr>
-<td align="right"><b>Tools</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=git,gitlab&perline=10" height="44"/>
-&nbsp;<img src="https://cdn.simpleicons.org/confluence/1868DB" height="38" title="Confluence"/>
-</td>
-</tr>
-<tr>
-<td align="right"><b>BI & Analytics</b></td>
-<td>Power BI &nbsp;·&nbsp; Tableau</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,spring,kafka,redis,postgres,mysql,sqlite&perline=8" alt="Languages, backend and databases"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,gitlab,html&perline=8" alt="Cloud, DevOps and tools"/>
+</p>
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/snowflake/29B5E8" height="40" alt="Snowflake" title="Snowflake"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="40" alt="Apache Spark" title="Apache Spark"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="40" alt="Airflow" title="Airflow"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/hibernate/BCAE79" height="40" alt="Hibernate" title="Hibernate"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/confluence/1868DB" height="40" alt="Confluence" title="Confluence"/>
+</p>
+
+<p align="center"><sub>Also: dbt · Power BI · Tableau</sub></p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:29B5E8,100:0d1117&height=2" width="100%" alt=""/>
 
