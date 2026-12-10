@@ -65,21 +65,52 @@ I'm a **Backend & Data Engineer** with **4+ years** of building scalable microse
 <!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,spring,kafka,redis,postgres,mysql,sqlite&perline=8" alt="Languages, backend and databases"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,gitlab,html&perline=8" alt="Cloud, DevOps and tools"/>
-</p>
-
-<p align="center">
-  <img src="https://cdn.simpleicons.org/snowflake/29B5E8" height="40" alt="Snowflake" title="Snowflake"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="40" alt="Apache Spark" title="Apache Spark"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="40" alt="Airflow" title="Airflow"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/hibernate/BCAE79" height="40" alt="Hibernate" title="Hibernate"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/confluence/1868DB" height="40" alt="Confluence" title="Confluence"/>
-</p>
-
-<p align="center"><sub>Also: dbt · Power BI · Tableau</sub></p>
+<table>
+<tr>
+<td align="right" nowrap><b>Languages</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=java,py,html&perline=10" height="44"/>
+</td>
+</tr>
+<tr>
+<td align="right" nowrap><b>Backend&nbsp;&&nbsp;Messaging</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=spring,kafka,redis&perline=10" height="44"/>
+&nbsp;<img src="https://cdn.simpleicons.org/hibernate/BCAE79" height="38" alt="Hibernate" title="Hibernate"/>
+</td>
+</tr>
+<tr>
+<td align="right" nowrap><b>Data&nbsp;Engineering</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/snowflake/29B5E8" height="38" alt="Snowflake" title="Snowflake"/>&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="38" alt="Apache Spark" title="Apache Spark"/>&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="38" alt="Airflow" title="Airflow"/>
+</td>
+</tr>
+<tr>
+<td align="right" nowrap><b>Databases</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&perline=10" height="44"/>
+</td>
+</tr>
+<tr>
+<td align="right" nowrap><b>Cloud&nbsp;&&nbsp;DevOps</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions&perline=10" height="44"/>
+</td>
+</tr>
+<tr>
+<td align="right" nowrap><b>Tools</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,gitlab&perline=10" height="44"/>
+&nbsp;<img src="https://cdn.simpleicons.org/confluence/1868DB" height="38" alt="Confluence" title="Confluence"/>
+</td>
+</tr>
+<tr>
+<td align="right" nowrap><b>Analytics&nbsp;&&nbsp;BI</b></td>
+<td>
+dbt &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; Tableau
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:29B5E8,100:0d1117&height=2" width="100%" alt=""/>
 
