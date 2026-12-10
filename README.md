@@ -115,15 +115,7 @@ I'm a **Backend & Data Engineer** with **4+ years** of building scalable microse
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:29B5E8,100:0d1117&height=2" width="100%" alt=""/>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="./metrics.stats.svg" alt="GitHub stats"/>
-</p>
-
-<p align="center">
-  <img src="./metrics.languages.svg" alt="Most used languages"/>
-</p>
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=HassanYosuf&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
@@ -134,14 +126,6 @@ I'm a **Backend & Data Engineer** with **4+ years** of building scalable microse
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HassanYosuf/HassanYosuf/output/github-snake-dark.svg"/>
     <img src="https://raw.githubusercontent.com/HassanYosuf/HassanYosuf/output/github-snake.svg" width="100%" alt="Contribution snake"/>
   </picture>
-</p>
-
-<br/>
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="./metrics.achievements.svg" alt="GitHub achievements"/>
 </p>
 
 ## 🔝 Top Contributed Repos
